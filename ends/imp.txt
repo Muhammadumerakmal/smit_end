@@ -1,0 +1,17 @@
+router ka module
+
+component ka module
+
+inline functions
+
+console use nahi karna hai
+
+ctrl + p = debugger 
+
+use word; debugger
+
+
+remove unused packages etc
+
+memo = remove unnecsaerry re-rendering
+
